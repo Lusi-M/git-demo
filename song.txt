@@ -1,1 +1,2 @@
 Hi this is not a real file just a test
+And this is the second line to edit the file and then to pull it to our local machine 
